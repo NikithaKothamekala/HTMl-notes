@@ -1,0 +1,1047 @@
+# 🚀 Day 01 – HTML Introduction and Structure
+
+## 📌 Today's Topics
+
+1. Introduction to HTML
+2. Full form and meaning of HTML
+3. Why do we use HTML?
+4. HTML vs CSS vs JavaScript
+5. Webpage vs Website
+6. Web Browsers
+7. HTML Tags
+8. HTML Elements
+9. HTML Attributes
+10. Basic HTML Document Structure
+11. Explanation of Every Line
+12. Head vs Body
+13. Title vs H1
+14. HTML Nesting
+15. Void Elements
+16. DOCTYPE and Quirks Mode
+17. Creating and Running an HTML File
+18. Practical Programs
+19. Interview Questions with Answers
+20. Practice Questions
+21. Important Keywords and Memory Tricks
+22. Revision Checklist
+
+---
+
+# 1. What is HTML?
+
+HTML stands for **HyperText Markup Language**.
+
+HTML is a markup language used to create and structure the content of webpages.
+
+In simple words, HTML tells the browser what content should appear on a webpage.
+
+For example:
+- This is a heading.
+- This is a paragraph.
+- This is an image.
+- This is a link.
+- This is a button.
+
+### Example
+
+```html
+<h1>Welcome to My Website</h1>
+<p>I am learning HTML.</p>
+```
+
+Here:
+- `<h1>` creates a heading.
+- `<p>` creates a paragraph.
+
+### Full Form of HTML
+
+| Word | Meaning |
+|---|---|
+| HyperText | Text connected to other pages through links |
+| Markup | Instructions used to organise and describe content |
+| Language | A way of communicating instructions |
+
+**Remember:** HTML = Structure of a webpage.
+
+# 2. Why Do We Use HTML?
+
+Imagine building a house.
+
+A house needs:
+- Walls
+- Doors
+- Windows
+- Rooms
+- A roof
+
+Similarly, a webpage needs a structure.
+
+We use HTML to:
+1. Create headings.
+2. Add paragraphs.
+3. Display images.
+4. Create links.
+5. Create lists.
+6. Create tables.
+7. Create forms.
+8. Add buttons.
+9. Organise webpage content.
+
+Without HTML, we wouldn't have the structured webpage content that we want the browser to display.
+
+# 3. HTML vs CSS vs JavaScript
+
+These are three important technologies used in web development.
+
+Think about a human body:
+
+| Technology | Purpose | Example |
+|---|---|---|
+| HTML | Structure | Skeleton |
+| CSS | Appearance | Styling and design |
+| JavaScript | Behaviour | Interactions and actions |
+
+### Simple Explanation
+
+**HTML – Structure**
+
+Creates the basic content of a webpage.
+
+**CSS – Styling**
+
+Makes the webpage attractive using colours, fonts, backgrounds and designs.
+
+**JavaScript – Functionality**
+
+Makes the webpage interactive, such as responding to clicks and user actions.
+
+### Memory Trick
+
+- HTML = What is there?
+- CSS = How does it look?
+- JavaScript = What does it do?
+
+# 4. What is a Webpage?
+
+A webpage is a single page that we open and view in a web browser.
+
+Examples:
+- Home page
+- About Us page
+- Contact page
+- Login page
+
+# 5. What is a Website?
+
+A website is a collection of related webpages connected together.
+
+Example:
+
+A college website may contain:
+- Home
+- About
+- Courses
+- Admissions
+- Contact Us
+
+### Difference Between Webpage and Website
+
+| Webpage | Website |
+|---|---|
+| A single page | Collection of related pages |
+| Contains specific information | Contains different sections and pages |
+| Example: About Us page | Example: College website |
+
+**Memory Trick:** Website = Book; Webpages = Pages inside the book.
+
+# 6. What is a Web Browser?
+
+A web browser is software used to open and display webpages.
+
+Examples:
+1. Google Chrome
+2. Mozilla Firefox
+3. Microsoft Edge
+4. Safari
+
+### How Does a Browser Work?
+
+1. We write HTML code.
+2. We save it as an HTML file.
+3. We open the file in a browser.
+4. The browser reads and parses the HTML.
+5. The browser creates a document structure called the DOM.
+6. The browser displays the webpage.
+
+**DOM stands for Document Object Model.**
+
+It represents the HTML document as a tree-like structure of objects.
+
+# 7. What are HTML Tags?
+
+An HTML tag is markup written inside angle brackets (`< >`).
+
+Example:
+
+```html
+<h1>
+```
+
+This is called an opening tag.
+
+Example:
+
+```html
+</h1>
+```
+
+This is called a closing tag.
+
+Notice the difference:
+
+- Opening tag: `<h1>`
+- Closing tag: `</h1>`
+
+The closing tag contains a forward slash `/`.
+
+### Complete Example
+
+```html
+<h1>Hello Coder!</h1>
+```
+
+Explanation:
+
+- `<h1>` = Opening tag
+- `Hello Coder!` = Content
+- `</h1>` = Closing tag
+
+### Remember
+
+Most HTML elements have opening and closing tags, but some elements are void elements and do not need closing tags.
+
+# 8. What are HTML Elements?
+
+An HTML element generally consists of:
+
+**Opening Tag + Content + Closing Tag**
+
+Example:
+
+```html
+<p>I am learning HTML.</p>
+```
+
+| Part | Example |
+|---|---|
+| Opening tag | `<p>` |
+| Content | I am learning HTML. |
+| Closing tag | `</p>` |
+| Complete element | `<p>I am learning HTML.</p>` |
+
+### Difference Between Tag and Element
+
+**Tag:** Only the markup part.
+
+**Element:** The complete structure, including the content.
+
+Example:
+
+```html
+<p>Hello</p>
+```
+
+- `<p>` = Opening tag
+- `</p>` = Closing tag
+- `<p>Hello</p>` = Complete element
+
+**Memory Trick:** Tag is a part; element is the whole thing.
+
+# 9. What are HTML Attributes?
+
+Attributes provide additional information about HTML elements.
+
+They are generally written inside the opening tag.
+
+### Example 1
+
+```html
+<a href="https://www.google.com">Google</a>
+```
+
+Explanation:
+
+- `<a>` = Anchor element.
+- `href` = Attribute name.
+- `https://www.google.com` = Attribute value.
+- `Google` = Visible link text.
+
+The `href` attribute tells the browser where the link should go.
+
+### Example 2
+
+```html
+<h1 style="color: red;">Hello Coder!</h1>
+```
+
+Here:
+- `style` = Attribute name.
+- `color: red;` = Attribute value.
+
+### Remember
+
+Attributes give extra information about an element.
+
+**Memory Trick:** Attributes = Extra information.
+
+# 10. Basic HTML Document Structure
+
+Every normal HTML document follows a basic structure.
+
+### Complete HTML Boilerplate
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My First Webpage</title>
+</head>
+
+<body>
+
+    <h1>Hello World!</h1>
+
+    <p>Welcome to my first HTML webpage.</p>
+
+</body>
+
+</html>
+```
+
+Now let's understand every line.
+
+## 10.1 DOCTYPE Declaration
+
+```html
+<!DOCTYPE html>
+```
+
+It tells the browser that we are using modern HTML (HTML5).
+
+Important points:
+- It is called the document type declaration.
+- It is not an HTML element.
+- It should appear at the beginning of the document.
+- It helps the browser use standards mode.
+
+**Memory Trick:** DOCTYPE = Tell the browser which document standard to use.
+
+## 10.2 HTML Root Element
+
+```html
+<html lang="en">
+</html>
+```
+
+The `<html>` element is the root element of an HTML document.
+
+Think of it as a big box containing the entire webpage.
+
+Important points:
+- It is the root element.
+- All other HTML elements are normally inside it.
+- `lang` is an attribute.
+- `en` means English.
+
+## 10.3 HEAD Element
+
+```html
+<head>
+</head>
+```
+
+The head contains information ABOUT the webpage.
+
+Examples:
+- Page title
+- Character encoding
+- Viewport settings
+- CSS links
+- Metadata
+
+Most information inside the head is not displayed as the main webpage content.
+
+**Remember:** HEAD = Information about the webpage.
+
+## 10.4 Meta Charset
+
+```html
+<meta charset="UTF-8">
+```
+
+This tells the browser which character encoding to use.
+
+In simple words, it helps the browser correctly display letters, numbers and symbols.
+
+Examples:
+- English letters
+- Numbers
+- ₹
+- ©
+
+Important:
+- `charset` means character set.
+- `UTF-8` is a widely used character encoding.
+- It supports characters from many languages.
+
+## 10.5 Viewport Meta Tag
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
+This helps webpages display properly on different device screen sizes.
+
+Explanation:
+
+| Part | Meaning |
+|---|---|
+| `name="viewport"` | Identifies viewport settings |
+| `width=device-width` | Matches the viewport width to the device width |
+| `initial-scale=1.0` | Sets the initial zoom level to 100% |
+
+**Memory Trick:** Viewport = Visible browser layout area.
+
+## 10.6 TITLE Element
+
+```html
+<title>My First Webpage</title>
+```
+
+It specifies the webpage title.
+
+Where does it appear?
+
+It appears in the browser tab.
+
+Important:
+- It is written inside the head.
+- It does not create a visible heading inside the webpage.
+- It helps users identify the webpage in browser tabs.
+
+## 10.7 BODY Element
+
+```html
+<body>
+
+    <h1>Hello World!</h1>
+
+    <p>Welcome to my first webpage.</p>
+
+</body>
+```
+
+The body contains the main content displayed on the webpage.
+
+Examples:
+- Headings
+- Paragraphs
+- Images
+- Links
+- Lists
+- Tables
+- Forms
+- Buttons
+
+**Memory Trick:** BODY = Visible webpage content.
+
+## 10.8 Closing HTML Element
+
+```html
+</html>
+```
+
+It closes the root HTML element and marks the end of the HTML document.
+
+# 11. Difference Between HEAD and BODY
+
+| HEAD | BODY |
+|---|---|
+| Contains information about the webpage | Contains main webpage content |
+| Written using `<head>` | Written using `<body>` |
+| Contains title and metadata | Contains headings and paragraphs |
+| Usually not visible as page content | Main content is displayed |
+
+### Easy Memory Trick
+
+HEAD = Information about the page.
+
+BODY = Content of the page.
+
+# 12. Difference Between TITLE and H1
+
+These two are very important. Don't confuse them!
+
+### TITLE
+
+```html
+<title>My Website</title>
+```
+
+- Written inside `<head>`.
+- Appears in the browser tab.
+- Specifies the webpage title.
+
+### H1
+
+```html
+<h1>My Website</h1>
+```
+
+- Written inside `<body>`.
+- Appears as a heading on the webpage.
+- Represents the main heading.
+
+### Difference
+
+| TITLE | H1 |
+|---|---|
+| Browser tab title | Webpage heading |
+| Inside head | Inside body |
+| Specifies page title | Displays main heading |
+
+**Memory Trick:**
+
+TITLE = Browser tab.
+
+H1 = Webpage heading.
+
+# 13. What is HTML Nesting?
+
+Nesting means placing one HTML element inside another HTML element.
+
+### Correct Example
+
+```html
+<p>
+    <strong>Hello Coder!</strong>
+</p>
+```
+
+Here, the `strong` element is inside the paragraph element.
+
+### Incorrect Example
+
+```html
+<p>
+    <strong>Hello Coder!
+</p>
+</strong>
+```
+
+The tags are not closed in the correct order.
+
+### Important Rule
+
+The last element opened should be the first element closed.
+
+**Memory Trick:** Open inside, close outside.
+
+# 14. What are Void Elements?
+
+Void elements are HTML elements that do not need closing tags and cannot contain child content.
+
+Examples:
+
+```html
+<br>
+<hr>
+<img>
+<input>
+```
+
+| Element | Purpose |
+|---|---|
+| `<br>` | Creates a line break |
+| `<hr>` | Creates a thematic break |
+| `<img>` | Displays an image |
+| `<input>` | Creates an input control |
+
+We will study these elements in detail in future lessons.
+
+# 15. What Happens If a Closing Tag Is Missing?
+
+Browsers can automatically recover from many common HTML mistakes.
+
+Example:
+
+```html
+<body>
+    <h1>Hello Coder!</h1>
+    <p>I am learning HTML.
+</body>
+```
+
+Here, we forgot to close the paragraph using `</p>`.
+
+The browser will generally display the paragraph because it can recover from this particular error.
+
+However:
+- Always write correct HTML.
+- Missing tags can sometimes cause unexpected results.
+- Do not depend on the browser to fix your mistakes.
+
+**Memory Trick:** Browser can forgive mistakes, but developers should not make them!
+
+# 16. What is Quirks Mode?
+
+Quirks Mode is a browser mode that tries to reproduce older browser rendering behaviour.
+
+When a modern HTML document does not have a proper DOCTYPE declaration, the browser may enter Quirks Mode.
+
+Using:
+
+```html
+<!DOCTYPE html>
+```
+
+helps the browser use standards mode.
+
+# 17. How to Create and Run an HTML File in VS Code
+
+### Step 1: Open VS Code
+
+Open Visual Studio Code.
+
+### Step 2: Create a Folder
+
+Create a folder called:
+
+`HTML-Learning`
+
+### Step 3: Open the Folder
+
+Go to:
+
+File → Open Folder → Select HTML-Learning.
+
+### Step 4: Create a File
+
+Create a new file named:
+
+`index.html`
+
+### Step 5: Write HTML Code
+
+Write your HTML program.
+
+### Step 6: Save
+
+Press:
+
+`Ctrl + S`
+
+### Step 7: Open in Browser
+
+Open the saved HTML file in Google Chrome or another browser.
+
+### Important
+
+The `.html` extension tells your computer that the file is an HTML document.
+
+# 18. Practical Programs
+
+## Program 1: First HTML Webpage
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+</head>
+
+<body>
+
+    <h1>Hello ChatGPT</h1>
+
+    <p>Thanks for teaching me HTML from scratch.</p>
+
+</body>
+
+</html>
+```
+
+## Program 2: Student Profile
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Student Profile</title>
+</head>
+
+<body>
+
+    <h1>About Me</h1>
+
+    <p>Kothamekala Nikitha Reddy</p>
+
+    <p>SVCE</p>
+
+    <p>I am learning HTML from scratch.</p>
+
+</body>
+
+</html>
+```
+
+### Expected Output
+
+About Me
+
+Kothamekala Nikitha Reddy
+
+SVCE
+
+I am learning HTML from scratch.
+
+# 19. Interview Questions with Answers
+
+### Q1. What is HTML?
+
+**Answer:** HTML is a markup language used to create and structure webpages. It tells the browser what content to display, such as headings, paragraphs, images and links.
+
+### Q2. What is the full form of HTML?
+
+**Answer:** HTML stands for HyperText Markup Language.
+
+### Q3. Is HTML a programming language?
+
+**Answer:** No, HTML is not a programming language. It is a markup language because it is used to structure webpage content, not to write programming logic.
+
+### Q4. Why do we use HTML?
+
+**Answer:** We use HTML to create the structure of webpages. It helps us add headings, paragraphs, images, links, tables and forms.
+
+### Q5. What is the difference between HTML, CSS and JavaScript?
+
+**Answer:**
+- HTML creates the structure of a webpage.
+- CSS makes the webpage look attractive using colours, fonts and designs.
+- JavaScript makes the webpage interactive.
+
+### Q6. What is a webpage?
+
+**Answer:** A webpage is a single page that we can open and view in a web browser.
+
+Example: A college About Us page.
+
+### Q7. What is a website?
+
+**Answer:** A website is a collection of related webpages connected together.
+
+Example: A college website may contain Home, About, Courses and Contact pages.
+
+### Q8. What is a web browser?
+
+**Answer:** A web browser is software used to open and display webpages.
+
+Examples: Google Chrome, Mozilla Firefox, Microsoft Edge and Safari.
+
+### Q9. What is an HTML tag?
+
+**Answer:** An HTML tag is markup written inside angle brackets (`< >`). It tells the browser what type of content we are writing.
+
+Example: `<h1>` is used to create a heading.
+
+### Q10. What is an HTML element?
+
+**Answer:** An HTML element is the complete structure containing an opening tag, content and a closing tag.
+
+Example:
+
+```html
+<p>Hello Coder!</p>
+```
+
+### Q11. What is the difference between a tag and an element?
+
+**Answer:** A tag is only a part of HTML markup, whereas an element is the complete structure.
+
+Example:
+- `<p>` is an opening tag.
+- `</p>` is a closing tag.
+- `<p>Hello</p>` is a complete element.
+
+### Q12. What are HTML attributes?
+
+**Answer:** Attributes provide extra information about an HTML element. They are usually written inside the opening tag.
+
+Example:
+
+```html
+<a href="https://www.google.com">Google</a>
+```
+
+Here, `href` is an attribute that specifies the link destination.
+
+### Q13. What is the purpose of DOCTYPE?
+
+**Answer:** `<!DOCTYPE html>` tells the browser that we are using modern HTML (HTML5). It helps the browser display the webpage in standards mode.
+
+### Q14. What is the root element of HTML?
+
+**Answer:** The `<html>` element is the root element. It contains the entire HTML document, including the head and body.
+
+### Q15. What is the difference between head and body?
+
+**Answer:**
+- The `<head>` contains information about the webpage, such as its title and metadata.
+- The `<body>` contains the main content displayed on the webpage, such as headings and paragraphs.
+
+### Q16. What is the purpose of the title element?
+
+**Answer:** The `<title>` element specifies the webpage title. It is displayed in the browser tab.
+
+Example:
+
+```html
+<title>My Website</title>
+```
+
+### Q17. What is the purpose of meta charset?
+
+**Answer:** `<meta charset="UTF-8">` tells the browser which character encoding to use. It helps display letters, symbols and characters correctly.
+
+### Q18. What is the viewport meta tag?
+
+**Answer:** The viewport meta tag helps a webpage adjust its layout to different screen sizes, such as mobile phones, tablets and computers.
+
+Example:
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
+### Q19. What is HTML nesting?
+
+**Answer:** HTML nesting means placing one HTML element inside another element.
+
+Example:
+
+```html
+<p>
+    <strong>Hello!</strong>
+</p>
+```
+
+Here, the `strong` element is inside the paragraph element.
+
+### Q20. What happens if a closing tag is missing?
+
+**Answer:** The browser can automatically handle some missing closing tags and still display the webpage. However, we should always close elements properly to avoid errors and unexpected results.
+
+### Q21. What are void elements in HTML?
+
+**Answer:** Void elements are HTML elements that do not need closing tags because they cannot contain child content.
+
+Examples:
+
+```html
+<br>
+<hr>
+<img>
+<input>
+```
+
+### Q22. What is the difference between title and h1?
+
+**Answer:** The `<title>` element displays the webpage title in the browser tab, whereas `<h1>` displays the main heading inside the webpage.
+
+### Q23. What is the DOM?
+
+**Answer:** DOM stands for Document Object Model. It represents an HTML document as a tree-like structure of objects. JavaScript can use the DOM to access and change webpage content.
+
+### Q24. What is Quirks Mode?
+
+**Answer:** Quirks Mode is a browser mode that tries to display webpages using older browser rendering behaviour. A proper DOCTYPE declaration helps the browser use standards mode instead.
+
+---
+
+# 20. Practice Questions
+
+Try these questions without looking at the answers.
+
+## A. Multiple Choice Questions
+
+1. What is the full form of HTML?
+2. Which element is the root element of HTML?
+3. Which declaration tells the browser that we are using HTML5?
+4. Where do we write the title element?
+5. Which element contains the main webpage content?
+6. What is `href`?
+7. Which is the correct closing tag for a paragraph?
+8. What is the purpose of the viewport meta tag?
+
+## B. Conceptual Questions
+
+1. Explain HTML in your own words.
+2. Why do we use HTML?
+3. Explain HTML vs CSS vs JavaScript.
+4. What is the difference between a webpage and a website?
+5. What is the difference between a tag and an element?
+6. Explain the purpose of DOCTYPE.
+7. Explain the difference between head and body.
+8. What is the difference between title and h1?
+
+## C. Find the Mistake
+
+### Question 1
+
+```html
+<p>Hello Coder!</h1>
+```
+
+Find the mistake and correct it.
+
+### Question 2
+
+```html
+<html>
+<body>
+<head>
+<title>My Page</title>
+</body>
+</head>
+</html>
+```
+
+Correct the document structure.
+
+### Question 3
+
+```html
+<p>
+    <strong>Hello
+</p>
+</strong>
+```
+
+Correct the nesting.
+
+## D. Coding Challenges
+
+### Challenge 1: My First Webpage
+
+Create a webpage containing:
+- A browser title called My First Website.
+- A main heading called Welcome.
+- A paragraph introducing yourself.
+
+### Challenge 2: Student Profile
+
+Create a webpage containing:
+- Browser title: My Student Profile.
+- Main heading: About Me.
+- Your name.
+- Your college name.
+- A paragraph explaining that you are learning HTML.
+
+### Challenge 3: Write From Memory
+
+Without looking at your notes, write the complete HTML structure containing:
+- DOCTYPE
+- HTML
+- HEAD
+- META charset
+- Viewport meta tag
+- TITLE
+- BODY
+
+---
+
+# 21. Important Keywords and Memory Tricks
+
+| Keyword | Easy Meaning |
+|---|---|
+| HTML | Structure of a webpage |
+| HyperText | Text connected through links |
+| Markup | Instructions to organise content |
+| Tag | Markup inside angle brackets |
+| Element | Complete HTML structure |
+| Attribute | Additional information |
+| DOCTYPE | Document type declaration |
+| Root element | Main parent element |
+| Metadata | Information about the webpage |
+| UTF-8 | Character encoding |
+| Viewport | Browser layout area |
+| DOM | Document Object Model |
+| Nesting | Placing elements inside other elements |
+| Quirks Mode | Older browser rendering compatibility mode |
+| Void element | Element without a closing tag |
+
+## Super Memory Tricks
+
+1. HTML = Skeleton of a website.
+2. HTML = Structure, CSS = Styling, JavaScript = Functionality.
+3. HEAD = Information about the page.
+4. BODY = Visible content.
+5. TITLE = Browser tab.
+6. H1 = Main webpage heading.
+7. DOCTYPE = Tell the browser which document standard to use.
+8. Attributes = Extra information.
+9. Tag = Part; Element = Whole.
+10. Nesting = Open inside, close outside.
+
+---
+
+# 22. Day 01 Revision Checklist
+
+- [ ] I understand what HTML means.
+- [ ] I know why HTML is used.
+- [ ] I understand HTML vs CSS vs JavaScript.
+- [ ] I understand webpages and websites.
+- [ ] I know what a web browser does.
+- [ ] I understand tags and elements.
+- [ ] I understand attributes.
+- [ ] I can explain DOCTYPE.
+- [ ] I understand the HTML root element.
+- [ ] I understand head and body.
+- [ ] I understand title and h1.
+- [ ] I understand meta charset.
+- [ ] I understand the viewport meta tag.
+- [ ] I understand HTML nesting.
+- [ ] I know about void elements.
+- [ ] I can write HTML boilerplate without help.
+- [ ] I can create and open an HTML file.
+- [ ] I can build a basic webpage independently.
+
+---
+
+## 🎯 Day 01 Completion
+
+**Topic:** HTML Introduction and Structure
+
+**Status:** COMPLETED
+
+**Practical Project:** My Student Profile
+
+**Next Topic:** Day 02 – To be decided.
+
+### Final Advice
+
+Don't just memorise HTML tags. Understand what each tag does, why we use it and where we use it.
+
+Whenever you forget something, come back to these notes and read the examples.
+
+**One concept at a time. One day at a time. Let's become strong in HTML!** 🚀
